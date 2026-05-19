@@ -1,0 +1,12 @@
+.main {
+    width: 80%;
+    background-color: pink;
+    box-shadow: 5px 5px 5px pink;
+    margin: 30px auto;
+    padding: 10px;
+    border-radius: 5px 5px;
+}
+
+.main3 {
+    text-align: center;
+}
